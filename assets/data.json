@@ -1,0 +1,14 @@
+[
+  {
+    "heading": "Welcome to DHAN NIWAS MULTITRADE PVT. LTD",
+    "title": "Who We Are",
+    "description": "DHAN NIWAS MULTITRADE PVT. LTD. is a dynamic and innovative company dedicated to providing top-quality products and services to our valued customers. With a commitment to excellence and a passion for growth, we have established ourselves as a trusted name in the industry. Our focus areas include self-employment, women empowerment, and agriculture.",
+    "image": "images/prod01.png"
+  },
+  {
+    "heading": "our product",
+    "title": "Crop Booster",
+    "description": "<h4>About Crop Booster</h4><p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Our Crop Booster is specially designed to enhance plant growth, improve soil fertility, and increase overall crop yield. It supports farmers by providing essential nutrients that promote healthier and more resilient crops, ensuring better productivity and sustainable agricultural practices.</p>",
+    "image": "images/prod02.png"
+  }
+]

@@ -1,0 +1,17 @@
+[
+  {
+    "type": "crops",
+    "heading": "Benefits of Crop Booster",
+    "title": "Crop Booster",
+    "description": "Crop Booster is a nature-based tonic formulated on various plant extracts. It enhances the essential effects and growth of crops, making it superior to other company products. Crop Booster is very effective even in adverse conditions.",
+    "image": "images/Outer-Crop-Booster.png",
+    "animation": "fade-right"
+  },
+  {
+    "type": "product",
+    "heading": "our product",
+    "title": "Crop Booster",
+    "description": "<h3>About Crop Booster</h3><p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Our Crop Booster is specially designed to enhance plant growth, improve soil fertility, and increase overall crop yield.</p>",
+    "image": "https://picsum.photos/600/401"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "image": "images/whatwedo-01.jpg",
+    "title": "Self-Employment",
+    "description": "Providing opportunities and resources for individuals to start and grow their own businesses.",
+    "animation": "fade-right"
+  },
+  {
+    "image": "images/whatwedo-02.jpg",
+    "title": "Agriculture",
+    "description": "Promoting sustainable agricultural practices and providing innovative solutions to enhance productivity and profitability.",
+    "animation": "fade-up"
+  },
+  {
+    "image": "images/whatwedo-03.jpg",
+    "title": "Women Empowerment",
+    "description": "Supporting women in achieving economic independence and leadership roles in various sectors.",
+    "animation": "fade-left"
+  }
+]

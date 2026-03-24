@@ -1,0 +1,18 @@
+[
+  {
+    "type": "ladygrow",
+    "heading": "Benefits of Crop Booster",
+    "title": "Lady Grow",
+    "description": "Lady Grow Anion Sanitary Napkins are designed to provide ultimate comfort and protection during your menstrual cycle. Our advanced anion technology ensures that the napkins are skin-friendly and breathable, allowing your skin to stay fresh and irritation-free.",
+    "image1": "images/prod03.png",
+    "image2": "images/prod05.png",
+    "animation": "fade-right"
+  },
+  {
+    "type": "product",
+    "heading": "our product",
+    "title": "Crop Booster",
+    "description": "<h3>About Crop Booster</h3><p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Our Crop Booster is specially designed to enhance plant growth, improve soil fertility, and increase overall crop yield.</p>",
+    "image": "https://picsum.photos/600/401"
+  }
+]

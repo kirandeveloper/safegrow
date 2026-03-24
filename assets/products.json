@@ -1,0 +1,14 @@
+[
+  {
+    "image": "images/prod03.png",
+    "delay": "0"
+  },
+  {
+    "image": "images/prod04.png",
+    "delay": "100"
+  },
+  {
+    "image": "images/prod05.png",
+    "delay": "200"
+  }
+]

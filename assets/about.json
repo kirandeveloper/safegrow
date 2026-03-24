@@ -1,0 +1,44 @@
+[
+  {
+    "type": "about",
+    "heading": "WHO WE ARE",
+    "title": "Welcome to DHAN NIWAS MULTITRADE PVT. LTD",
+    "description": "DHAN NIWAS MULTITRADE PVT. LTD. is a dynamic and innovative company dedicated to providing top-quality products and services to our valued customers. With a commitment to excellence and a passion for growth, we have established ourselves as a trusted name in the industry. Our focus areas include self-employment, women empowerment, and agriculture.",
+    "image": "images/about-hero.webp",
+    "animation": "fade-right"
+  },
+  {
+    "type": "product",
+    "heading": "our product",
+    "title": "Crop Booster",
+    "description": "<h3>About Crop Booster</h3><p>Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p><p>Our Crop Booster is specially designed to enhance plant growth, improve soil fertility, and increase overall crop yield.</p>",
+    "image": "https://picsum.photos/600/401"
+  },
+  {
+    "type": "features",
+    "items": [
+      {
+        "icon": "bi-eye",
+        "title": "Vision",
+        "description": "To Enrich and Empower people life to achieve Financial Independence"
+      },
+      {
+        "icon": "bi-bullseye",
+        "title": "Mission",
+        "description": "Committed to providing Simple, Responsive and Innovative Financial Solutions."
+      },
+      {
+        "icon": "bi-bullseye",
+        "title": "Values",
+        "description": "Service | Transparency | Ethics | Politeness | Sustainability"
+      }
+    ]
+  },
+  {
+    "type": "other",
+    "heading": "Heading 3",
+    "title": "Title 3",
+    "description": "Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.",
+    "image": "https://picsum.photos/600/402"
+  }
+]
